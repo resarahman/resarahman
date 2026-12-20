@@ -1,0 +1,166 @@
+{
+  "name": "Resa Rahman",
+  "handle": "resarahman",
+  "headline": "Full Stack Web & WordPress Developer",
+  "tagline": "Building modern web applications and WordPress solutions.",
+  "location": "Bandung, Indonesia",
+  "summary": "Full-stack web and WordPress developer based in Bandung, Indonesia. Building web applications with JavaScript, PHP, React, Next.js and WordPress.",
+  "availability": "Open to freelance work",
+  "current": {
+    "role": "Freelance Full Stack Web & WordPress Developer",
+    "company": "Freelance",
+    "since": "2013-07"
+  },
+  "experience": [
+    {
+      "role": "Freelance Full Stack Web & WordPress Developer",
+      "company": "Freelance",
+      "start": "2013-07",
+      "end": null,
+      "highlights": [
+        "Full-stack web application development",
+        "WordPress themes, plugins and integrations"
+      ]
+    }
+  ],
+  "education": [],
+  "certifications": [],
+  "projects": [
+    {
+      "name": "resarahman.github.io",
+      "description": "Personal website hosted on GitHub Pages.",
+      "stack": [
+        "JavaScript",
+        "HTML",
+        "CSS"
+      ],
+      "repo": "resarahman/resarahman.github.io",
+      "url": "http://resarahman.github.io/"
+    },
+    {
+      "name": "NextJS + WordPress",
+      "description": "A starter that connects a Next.js frontend with WordPress.",
+      "stack": [
+        "Next.js",
+        "React",
+        "WordPress"
+      ],
+      "repo": "resarahman/nextjs-wordpress",
+      "url": "https://nextjs-wordpress-indol.now.sh"
+    },
+    {
+      "name": "Jabar Energi",
+      "description": "A JavaScript project for Jabar Energi.",
+      "stack": [
+        "JavaScript",
+        "React Native"
+      ],
+      "repo": "resarahman/rn-jabar-energi",
+      "url": null
+    },
+    {
+      "name": "ThemeStry",
+      "description": "A starter WordPress theme based on Underscores and Bootstrap.",
+      "stack": [
+        "PHP",
+        "WordPress",
+        "Bootstrap"
+      ],
+      "repo": "resarahman/themestry",
+      "url": null
+    },
+    {
+      "name": "Pinshop Slider Featured",
+      "description": "A Pinshop child theme add-on for a featured second slider.",
+      "stack": [
+        "PHP",
+        "WordPress"
+      ],
+      "repo": "resarahman/pinshop-slider-featured",
+      "url": null
+    },
+    {
+      "name": "Theme Update Tester",
+      "description": "A test project for theme update workflows.",
+      "stack": [
+        "PHP",
+        "WordPress"
+      ],
+      "repo": "resarahman/testingthemeupdate",
+      "url": null
+    }
+  ],
+  "skills": {
+    "languages": [
+      "JavaScript",
+      "PHP",
+      "HTML",
+      "CSS"
+    ],
+    "frameworks": [
+      "React",
+      "Next.js",
+      "Node.js",
+      "WordPress"
+    ],
+    "infra": [
+      "GitHub Actions",
+      "Linux"
+    ],
+    "databases": [
+      "MySQL"
+    ],
+    "tools": [
+      "Git",
+      "GitHub",
+      "VS Code"
+    ]
+  },
+  "skillicons": {
+    "dev": "js,php,react,nextjs,nodejs,html,css",
+    "infra": "githubactions,linux",
+    "tools": "git,github,vscode"
+  },
+  "socials": [
+    {
+      "label": "Website",
+      "url": "http://resarahman.github.io/",
+      "icon": "website",
+      "handle": "resarahman.github.io"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/resarahman",
+      "icon": "github",
+      "handle": "@resarahman"
+    },
+    {
+      "label": "X",
+      "url": "https://twitter.com/resarahman",
+      "icon": "x",
+      "handle": "@resarahman"
+    }
+  ],
+  "email": "resa.rahman@gmail.com",
+  "website": "http://resarahman.github.io/",
+  "blog": null,
+  "blog_posts": [],
+  "more_projects": [],
+  "honors": [],
+  "projects_auto": {
+    "enabled": true,
+    "limit": 6,
+    "exclude": [
+      "resarahman"
+    ],
+    "note": "Generator lists recently-pushed own non-fork public repos not already featured."
+  },
+  "now": "Working from home on full-stack web and WordPress projects.",
+  "wakatime": null,
+  "linkedin": null,
+  "cv": null,
+  "oss": {
+    "exclude": [],
+    "note": "Public repositories shown on the open-source card."
+  }
+}
