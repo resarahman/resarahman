@@ -95,31 +95,47 @@
       "JavaScript",
       "PHP",
       "HTML",
-      "CSS"
+      "CSS",
+      "TypeScript",
+      "HTML5",
+      "CSS3"
     ],
     "frameworks": [
       "React",
+      "WordPress",
+      "Laravel",
+      "Laravel Livewire",
       "Next.js",
       "Node.js",
-      "WordPress"
+      "Tailwind CSS",
+      "Shadcn UI"
     ],
     "infra": [
       "GitHub Actions",
-      "Linux"
+      "Linux",
+      "Docker",
+      "Nginx",
+      "Ubuntu"
     ],
     "databases": [
-      "MySQL"
+      "MySQL",
+      "PostgreSQL",
+      "Supabase"
     ],
     "tools": [
       "Git",
       "GitHub",
-      "VS Code"
+      "VS Code",
+      "Figma",
+      "Android Studio",
+      "Postman",
+      "npm"
     ]
   },
   "skillicons": {
-    "dev": "js,php,react,nextjs,nodejs,html,css",
-    "infra": "githubactions,linux",
-    "tools": "git,github,vscode"
+    "dev": "php,laravel,nextjs,react,ts,js,tailwind,nodejs,html,css",
+    "infra": "docker,githubactions,nginx,linux,ubuntu,postgres,mysql,supabase",
+    "tools": "figma,git,github,vscode,androidstudio,postman,npm"
   },
   "socials": [
     {
@@ -129,9 +145,21 @@
       "handle": "resarahman.github.io"
     },
     {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/resa-rahman-360b6733/",
+      "icon": "linkedin",
+      "handle": "in/resarahman"
+    },
+    {
       "label": "GitHub",
       "url": "https://github.com/resarahman",
       "icon": "github",
+      "handle": "@resarahman"
+    },
+    {
+      "label": "Threads",
+      "url": "https://www.threads.com/@resarahman.ig",
+      "icon": "threads",
       "handle": "@resarahman"
     },
     {
