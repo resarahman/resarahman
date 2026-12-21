@@ -13,17 +13,52 @@
   },
   "experience": [
     {
-      "role": "Freelance Full Stack Web & WordPress Developer",
-      "company": "Freelance",
-      "start": "2013-07",
-      "end": null,
+      "role": "WordPress Developer",
+      "company": "Avada.com",
+      "start": "2020-10",
+      "end": "2026-10",
       "highlights": [
-        "Full-stack web application development",
-        "WordPress themes, plugins and integrations"
+        "Responsible to completing all on-going tasks and projects on Avada website builder development",
+        "Collaborating with the team to ensure timely delivery of features and bug fixes"
+      ]
+    },
+    {
+      "role": "Fullstack Developer",
+      "company": "GGWP.ID",
+      "start": "2020-01",
+      "end": "2020-03",
+      "highlights": [
+        "Developed and maintained news portal for game industry in Indonesia using Laravel, React & React Native",
+        "Collaborating with the team to ensure timely delivery of features and bug fixes"
+      ]
+    },
+    {
+      "role": "WordPress Developer",
+      "company": "Themify.me",
+      "start": "2013-07",
+      "end": "2019-10",
+      "highlights": [
+        "Responsible to completing building Themify page builder, themes and plugins"
+      ]
+    },
+    {
+      "role": "Project Manager",
+      "company": "Wgs.co.id",
+      "start": "2010-03",
+      "end": "2012-12",
+      "highlights": [
+        "Managing and leading a team of developers to deliver web projects on time and within budget",
+        "Collaborating with clients to understand their requirements and provide technical solutions"
       ]
     }
   ],
-  "education": [],
+  "education": [
+    {
+      "degree": "Applied Bachelor's Degree in Business Digital",
+      "school": "Akademi Digital Bandung",
+      "year": "2025-present"
+    }
+  ],
   "certifications": [],
   "projects": [
     {
